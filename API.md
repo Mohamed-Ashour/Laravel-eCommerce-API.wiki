@@ -17,6 +17,9 @@ you should save it to use it in the next requests.
 - To list all products in latest order:  
 **Get** http://localhost:8000/api/products?token={user_web_token}
 
+- To list all categories:  
+**Get** http://localhost:8000/api/categories?token={user_web_token}
+
 - To list all products specific category:  
 **Get** http://localhost:8000/api/categories/{category_id}?token={user_web_token}
  
