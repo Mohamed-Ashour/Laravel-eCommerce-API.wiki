@@ -23,3 +23,5 @@ to get the application to work you need to follow these steps:
 `$ php artisan serve`
 
 Now the application is working on http://localhost:8000/
+Admin-email: admin@admin.com
+Admin-password: password
