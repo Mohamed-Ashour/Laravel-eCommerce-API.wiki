@@ -19,9 +19,9 @@ to get the application to work you need to follow these steps:
 6- Seed database tables.  
 `$ php artisan db:seed`
 
-7- Start the server.
+7- Start the server.  
 `$ php artisan serve`
 
-Now the application is working on http://localhost:8000/
-Admin-email: admin@admin.com
+Now the application is working on http://localhost:8000/  
+Admin-email: admin@admin.com  
 Admin-password: password
