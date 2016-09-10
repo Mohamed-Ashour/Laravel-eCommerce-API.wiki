@@ -14,12 +14,12 @@ you should save it to use it in the next requests.
 - To get the logged in user details send request:    
 **Get** http://localhost:8000/api/authenticate?token={user_web_token}
 
-- To list all products in latest order:  
+- To list all products in latest order send request:  
 **Get** http://localhost:8000/api/products?token={user_web_token}
 
-- To list all categories:  
+- To list all categories send request:  
 **Get** http://localhost:8000/api/categories?token={user_web_token}
 
-- To list all products specific category:  
+- To list all products specific category  send request:  
 **Get** http://localhost:8000/api/categories/{category_id}?token={user_web_token}
  
