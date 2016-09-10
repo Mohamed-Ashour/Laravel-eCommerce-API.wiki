@@ -20,6 +20,6 @@ you should save it to use it in the next requests.
 - To list all categories send request:  
 **Get** http://localhost:8000/api/categories?token={user_web_token}
 
-- To list all products specific category  send request:  
+- To list all products in specific category  send request:  
 **Get** http://localhost:8000/api/categories/{category_id}?token={user_web_token}
  
