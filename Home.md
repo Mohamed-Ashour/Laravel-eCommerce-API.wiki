@@ -9,7 +9,7 @@ to get the application to work you need to follow these steps:
     `$ cd Laravel-eCommerce-API`
 
 3- Install dependencies.  
-`$ comoser install`
+`$ composer install`
 
 4- Edit the ".env" file with your "DB_DATABASE", "DB_USERNAME" and "DB_PASSWORD" values.
 
